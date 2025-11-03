@@ -2,6 +2,10 @@
 
 ![Demo screenshot](demo.png)
 
+## Acesso
+
+Para acessar o projeto acesse a seguinte URL: https://caiohluwi.github.io/mapty-workouts/public/
+
 ## Problema
 
 Armazenar informações sobre o treino (localização, distância, duração, cadência/elev. ganho) de forma simples e persistente para que o usuário possa revisar seus treinos posteriormente.
